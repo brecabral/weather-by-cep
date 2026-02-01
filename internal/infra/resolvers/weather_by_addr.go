@@ -3,6 +3,7 @@ package resolvers
 import (
 	"encoding/json"
 	"errors"
+	"log"
 	"net/http"
 	"net/url"
 	"os"
@@ -41,6 +42,7 @@ func weatherAPIRequest(addr string) (float32, error) {
 	encodeAddr := url.QueryEscape(addr)
 	key := os.Getenv("WEATHER_API_KEY")
 	if key == "" {
+		log.Print("API KEY NOT FOUND")
 		return 0, errors.New("Weather API KEY not found")
 	}
 
