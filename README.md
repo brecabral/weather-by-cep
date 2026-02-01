@@ -11,3 +11,9 @@ API em Go para consultar a temperatura atual a partir de um CEP brasileiro, util
     - Celsius
     - Fahrenheit
     - Kelvin
+
+### Deploy
+
+O projeto está hospedado em Google Cloud disponivel pelo link: [weather-by-cep](https://weather-by-cep-nh7ljfolmq-uc.a.run.app/)
+
+Para consultar um CEP passe o mesmo como parâmetro na URL por exemplo: *exemplo.com/?cep=00000000*
